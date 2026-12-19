@@ -36,7 +36,6 @@
 
 ## 📸 Скриншоты
 
-*(Здесь можно будет разместить скриншоты вашего приложения)*
 ![Скриншот Catalog](assets/screenshot.png)
 *Классический вид с боковой панелью, сеткой файлов и строкой состояния.*
 
@@ -50,6 +49,50 @@
 **Arch Linux / Manjaro:**
 ```bash
 sudo pacman -S base-devel pkgconf gtk3 libxcb
+
+В случае если вы не желаете ставить зависимости вы можете скачать приложение catalog.appimage из раздела release/linux/catalog
+
+
+Ubuntu / Debian:\
+sudo apt install build-essential pkg-config libgtk-3-dev libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev
+
+
+
+Сборка из исходного кода
+
+    Клонируйте репозиторий:
+    git clone https://github.com/DerZero/catalog.git
+    cd catalog
+
+
+Соберите оптимизированную версию:
+cargo build --release
+
+Запустите приложение
+./target/release/catalog
+
+
+Системная установка (опционально)
+Проект включает скрипт для установки бинарного файла, иконок и .desktop файла в систему:
+
+chmod +x install.sh
+sudo ./install.sh
+
+
+После этого Catalog появится в меню приложений вашего окружения рабочего стола. Для удаления используйте sudo ./uninstall.sh.
+
+
+⌨️ Горячие клавиши
+Клавиша                                    Действие
+Enter                                    Открыть выбранную папку или файл (через xdg-open)
+Backspace                                Перейти в родительскую директорию (Вверх)
+Space                                    Выделить/снять выделение с элемента в фокусе
+Delete                                   Удалить выбранные элементы
+Ctrl + A                                 Выделить все файлы и папки в текущем каталоге
+Ctrl + H                                 Показать/скрыть скрытые файлы (начинающиеся с .)
+Tab / Shift + Tab                        Переместить клавиатурный фокус вперед/назад
+Стрелки                                  Навигация по сетке файлов с учетом колонок
+Esc                                      Закрыть диалоговые окна или отменить действие
 
 
 
