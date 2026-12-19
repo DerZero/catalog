@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- Чёрный фон терминала -->
+  <rect width="256" height="256" fill="#0a0a0a"/>
+  
+  <!-- Рамка терминала -->
+  <rect x="16" y="16" width="224" height="224" fill="none" stroke="#00ff00" stroke-width="3" rx="8"/>
+  
+  <!-- Заголовок терминала -->
+  <rect x="16" y="16" width="224" height="32" fill="#1a1a1a" rx="8"/>
+  <text x="32" y="38" font-family="monospace" font-size="16" fill="#00ff00" font-weight="bold">catalog</text>
+  <circle cx="216" cy="32" r="6" fill="#ff0000"/>
+  <circle cx="196" cy="32" r="6" fill="#ffff00"/>
+  <circle cx="176" cy="32" r="6" fill="#00ff00"/>
+  
+  <!-- ASCII-арт папка -->
+  <g transform="translate(48, 80)">
+    <!-- Верхняя часть папки -->
+    <text x="0" y="0" font-family="monospace" font-size="20" fill="#00ff00" font-weight="bold">┌──────────┐</text>
+    <text x="0" y="20" font-family="monospace" font-size="20" fill="#00ff00" font-weight="bold">│ ▓▓▓▓▓▓▓▓▓│</text>
+    <text x="0" y="40" font-family="monospace" font-size="20" fill="#00ff00" font-weight="bold">│ ▓▓▓▓▓▓▓▓▓│</text>
+    <text x="0" y="60" font-family="monospace" font-size="20" fill="#00ff00" font-weight="bold">└──────────┘</text>
+  </g>
+  
+  <!-- Командная строка -->
+  <text x="32" y="200" font-family="monospace" font-size="18" fill="#00ff00" font-weight="bold">></text>
+  <text x="52" y="200" font-family="monospace" font-size="18" fill="#00ff00">ls -la</text>
+  
+  <!-- Мигающий курсор -->
+  <rect x="120" y="188" width="10" height="16" fill="#00ff00" opacity="0.8">
+    <animate attributeName="opacity" values="0.8;0;0.8" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Эффект "матрицы" - падающие символы -->
+  <g opacity="0.3">
+    <text x="200" y="60" font-family="monospace" font-size="14" fill="#00ff00">0</text>
+    <text x="210" y="80" font-family="monospace" font-size="14" fill="#00ff00">1</text>
+    <text x="220" y="100" font-family="monospace" font-size="14" fill="#00ff00">1</text>
+    <text x="200" y="120" font-family="monospace" font-size="14" fill="#00ff00">0</text>
+    <text x="210" y="140" font-family="monospace" font-size="14" fill="#00ff00">1</text>
+    <text x="220" y="160" font-family="monospace" font-size="14" fill="#00ff00">0</text>
+  </g>
+</svg>
