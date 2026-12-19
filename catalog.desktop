@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Catalog
+GenericName=File Manager
+Comment=Retro-hacker style file manager
+Exec=/usr/local/bin/catalog
+Icon=catalog
+Terminal=false
+Categories=System;FileManager;
+Keywords=file;manager;explorer;browser;
+StartupNotify=true
+MimeType=inode/directory;
